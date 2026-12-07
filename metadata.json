@@ -1,0 +1,6 @@
+{
+  "name": "Connect Chat",
+  "description": "Real-time one-to-one messaging, YouTube video sharing, verified UPI subscriptions, and Capacitor Android APK project builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
