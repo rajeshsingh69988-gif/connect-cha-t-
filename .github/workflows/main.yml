@@ -19,9 +19,6 @@ jobs:
         with:
           node-version: 20
 
-      
-        run: npm instal
-
       - name: Build web app
         run: npm run build
 
