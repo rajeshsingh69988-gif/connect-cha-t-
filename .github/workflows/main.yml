@@ -19,7 +19,7 @@ jobs:
         with:
           node-version: 20
 
-      - name: Instal dependencies Instal dependencies
+      - name:  Instal dependencies
         run: npm instal
 
       - name: Build web app
