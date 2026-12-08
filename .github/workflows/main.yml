@@ -19,7 +19,7 @@ jobs:
         with:
           node-version: 20
 
-      - name:
+      - name : Build web app
         run: npm run build
 
       - name: Setup Java
